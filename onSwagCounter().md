@@ -1,15 +1,22 @@
 
-### onSwagCounter(sira,spr)
+### onSwagCounter()
+
+### Syntax
+
+***
+`onSwagCounter(int tick,FlxSprite sprite)`
 
 Triggers on countdown.
-sira: 0 = three, 1 = two, 2 = one, 3 = go, 4 = after countdown
+tick: 0 = three, 1 = two, 2 = one, 3 = go, 4 = after countdown
 
 spr: number sprite ("three.png", "go.png")
 
-EX:
+Example
+
+***
 ```
-function onSwagCounter(sira,spr)
-     debugPrint(sira)
+function onSwagCounter(tick,spr)
+     debugPrint(tick)
      setProperty(spr..".x",200)
 end
 ```
