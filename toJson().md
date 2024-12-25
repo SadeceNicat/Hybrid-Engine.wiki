@@ -1,4 +1,6 @@
 
+### toJson(array)
+
 Converts array/table to a JSON file (returns JSON).
 
 EX:
