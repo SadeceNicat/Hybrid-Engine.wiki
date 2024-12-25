@@ -17,3 +17,7 @@ Hybrid Engine has a lot of similarities to Psych Engine (Because it's based on P
 # CUSTOM MENU
 
 ## It allows you to create custom menus without source code.
+
+- [General Callbacks](https://github.com/SadeceNicat/Hybrid-Engine/wiki/Custom-Menus-(FOR-HSCRIPT)#general-callbacks)
+- [MainMenu Events](https://github.com/SadeceNicat/Hybrid-Engine/wiki/Custom-Menus-(FOR-HSCRIPT)#mainmenu-1)
+- [Freeplay Events](https://github.com/SadeceNicat/Hybrid-Engine/wiki/Custom-Menus-(FOR-HSCRIPT)#freeplay-1)
