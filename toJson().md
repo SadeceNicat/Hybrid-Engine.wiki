@@ -1,5 +1,5 @@
 
-# toJson(array)
+# toJson()
 
 ### Syntax
 ***
