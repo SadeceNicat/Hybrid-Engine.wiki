@@ -8,6 +8,7 @@ Converts array/table to a JSON file (returns JSON).
 
 ```
 local table = {"apple","orange","banana"}`
-local json = toJson(table)               
+local json = toJson(table)    
+           
 -- returns "["apple","orange","banana"]"
 ```
