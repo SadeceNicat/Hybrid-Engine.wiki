@@ -9,6 +9,7 @@ Hybrid Engine has a lot of similarities to Psych Engine (Because it's based on P
 ## There are some new functions in Hybrid Engine that will make your modding progress much easier.
 
 - [toJson()](https://github.com/SadeceNicat/Hybrid-Engine/wiki/toJson())
-- [toJson()](https://github.com/SadeceNicat/Hybrid-Engine/wiki/toJson())
-- [toJson()](https://github.com/SadeceNicat/Hybrid-Engine/wiki/toJson())
-- [toJson()](https://github.com/SadeceNicat/Hybrid-Engine/wiki/toJson())
+- [fromJson()](https://github.com/SadeceNicat/Hybrid-Engine/wiki/fromJson())
+- [openSite()](https://github.com/SadeceNicat/Hybrid-Engine/wiki/openSite())
+- [setClipBoard()](https://github.com/SadeceNicat/Hybrid-Engine/wiki/setClipBoard())
+- [onSwagCounter()](https://github.com/SadeceNicat/Hybrid-Engine/wiki/onSwagCounter())
