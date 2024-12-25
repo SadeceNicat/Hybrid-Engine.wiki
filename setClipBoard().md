@@ -1,9 +1,16 @@
 
-### setClipBoard(string)
+### setClipBoard()
+
+### Syntax
+
+***
+`setClipBoard(var value)`
 
 Copies and stores the string on your virtual clipboard.
 
-EX:
+Example
+
+***
 ```
 setClipBoard("I Love Hybrid Engine")
 
