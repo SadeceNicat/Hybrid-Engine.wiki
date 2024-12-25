@@ -7,4 +7,4 @@ Hybrid Engine has a lot of similarities to Psych Engine (Because it's based on P
 
 ## There are some new functions in Hybrid Engine that will make your modding progress much easier.
 
-
+- [toJson()](https://github.com/SadeceNicat/Hybrid-Engine/wiki/toJson())
